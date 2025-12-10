@@ -1,0 +1,5 @@
+{
+  "name": "TimePilot AI",
+  "description": "An intelligent time optimization assistant for students. It analyzes schedules, deadlines, and stress levels to generate pressure maps and optimized study timelines using Gemini AI.",
+  "requestFramePermissions": []
+}
